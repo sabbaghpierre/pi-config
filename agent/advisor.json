@@ -1,0 +1,7 @@
+{
+  "advisor": "llm7/default",
+  "advisorEffort": "high",
+  "advisorFallbackModel": "llm7/fast",
+  "executor": "llm7/default",
+  "executorEffort": "high"
+}

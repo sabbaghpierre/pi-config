@@ -1,0 +1,10 @@
+# Local credentials and runtime state (never commit)
+auth.json
+mcp-auth.json
+mcp.json
+*.backup-*
+*.bak-*
+sessions/
+pi-sessions/
+web-search-cache/
+*.log

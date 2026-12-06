@@ -1,0 +1,89 @@
+{
+	"version": 1,
+	"entries": [
+		{
+			"id": "gemini-1.5-flash",
+			"reason": "404 endpoint retired",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "gemini-1.5-flash-8b",
+			"reason": "404 endpoint retired",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "gemini-2.0-flash",
+			"reason": "404 endpoint retired",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "gemini-2.0-flash-lite",
+			"reason": "404 endpoint retired",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "gemini-2.5-flash-lite-preview-09-2025",
+			"reason": "404 preview decommissioned",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "moonshotai/Kimi-K2-Thinking",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "zai-org/GLM-4.7-Flash",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "moonshotai/Kimi-K2.6",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "moonshotai/Kimi-K2-Instruct-0905",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "zai-org/GLM-4.7",
+			"reason": "400 status code",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "zai-org/GLM-5.1",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "nvidia/nemotron-nano-9b-v2:free",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "nvidia/nemotron-nano-12b-v2-vl:free",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		},
+		{
+			"id": "deepseek-ai/DeepSeek-V3.2",
+			"reason": "empty + reasoning",
+			"addedAt": "2026-12-03T12:56:47.159Z",
+			"addedBy": "auto"
+		}
+	]
+}

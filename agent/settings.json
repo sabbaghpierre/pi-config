@@ -1,0 +1,38 @@
+{
+  "compaction": {
+    "enabled": true
+  },
+  "packages": [
+    "npm:pi-free",
+    "npm:pi-web-access",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-simplify",
+    "npm:pi-goal-x",
+    "npm:@wayofmono/pi-todo",
+    "npm:@juicesharp/rpiv-advisor",
+    "npm:@giladbarnea/pi-simple-team",
+    "npm:@janvitos/pi-plan-build",
+    "npm:@kylelavorato/pi-model-picker",
+    "npm:pi-sidebar-tui",
+    "npm:@faiku/pi-faiku-theme",
+    "npm:henices/pi-diff-view",
+    "npm:pi-smart-compact",
+    "npm:@pi-kit/permissions",
+    "npm:pi-rakit-doctor"
+  ],
+  "enabledModels": [
+    "llm7/default",
+    "llm7/fast"
+  ],
+  "quietStartup": true,
+  "defaultProvider": "llm7",
+  "defaultModel": "default",
+  "theme": "faiku",
+  "tuiMode": "fullscreen",
+  "hideThinkingBlock": true,
+  "defaultThinkingLevel": "max",
+  "textVerbosity": "high",
+  "faiku": {
+    "tabs": false
+  }
+}

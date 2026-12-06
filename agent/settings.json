@@ -2,6 +2,7 @@
   "compaction": {
     "enabled": true
   },
+  "skills": ["!~/.agents/skills/**"],
   "packages": [
     "npm:pi-free",
     "npm:pi-web-access",

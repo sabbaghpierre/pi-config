@@ -16,7 +16,7 @@
     "npm:@kylelavorato/pi-model-picker",
     "npm:pi-sidebar-tui",
     "npm:@faiku/pi-faiku-theme",
-    "npm:henices/pi-diff-view",
+    "git:github.com/henices/pi-diff-view",
     "npm:pi-smart-compact",
     "npm:@pi-kit/permissions",
     "npm:pi-rakit-doctor"
